@@ -1,162 +1,171 @@
 # Penny stock scanner
-_Last scan: Thu Dec 10, 09:27 PM ET · 40 stocks checked · 143 calls logged so far_
+_Last scan: Fri Dec 11, 09:19 PM ET · 40 stocks checked · 150 calls logged so far_
 
 ## Current signals
 
 | Ticker | Lean | Strength | Price | Today | Volume |
 |---|---|---|---|---|---|
-| **CODX** | BEARISH | 9/10 | $0.79 | -41.9% | 8.2x |
-| **GOVX** | BEARISH | 6/10 | $2.86 | -21.2% | 0.2x |
-| **NRXP** | BULLISH | 6/10 | $2.09 | +16.1% | 1.4x |
-| **PDC** | BULLISH | 5/10 | $0.81 | +90.2% | 138.4x |
-| **VNDA** | BULLISH | 5/10 | $5.68 | +33.0% | 20.4x |
-| **AUID** | BEARISH | 4/10 | $0.43 | -0.8% | 0.4x |
-| **NTHI** | BULLISH | 3/10 | $2.88 | +23.7% | 1.1x |
-| **VUZI** | BULLISH | 3/10 | $1.15 | -1.7% | 3.4x |
-| **LAES** | BULLISH | 3/10 | $3.41 | +11.4% | 1.7x |
-| **LCID** | BULLISH | 3/10 | $2.86 | +11.3% | 1.9x |
-| **MOBX** | BEARISH | 2/10 | $2.11 | +20.6% | 141.8x |
-| **PETS** | BULLISH | 2/10 | $1.06 | +17.8% | 1.9x |
-| **BKKT** | BULLISH | 2/10 | $1.95 | -2.5% | 0.8x |
-| **LCTX** | BEARISH | 2/10 | $0.78 | -5.5% | 0.5x |
-| **GT** | BULLISH | 2/10 | $3.35 | +0.3% | 0.6x |
-| **SOAR** | BEARISH | 2/10 | $0.18 | -3.9% | 0.1x |
-| **CYH** | BULLISH | 1/10 | $1.26 | +15.0% | 1.3x |
-| **OPTU** | BEARISH | 1/10 | $0.62 | -21.5% | 0.6x |
-| **CABO** | BULLISH | 1/10 | $1.47 | -15.5% | 0.9x |
-| **IQ** | BULLISH | 1/10 | $0.53 | +7.5% | 1.0x |
+| **CABO** | BULLISH | 7/10 | $3.66 | +149.1% | 79.1x |
+| **MEI** | BULLISH | 7/10 | $5.37 | +24.0% | 11.9x |
+| **OPTU** | BEARISH | 5/10 | $0.50 | -38.0% | 2.3x |
+| **ANNX** | BULLISH | 5/10 | $3.07 | +18.1% | 2.8x |
+| **OLOX** | BULLISH | 4/10 | $0.28 | +22.5% | 70.9x |
+| **SFIX** | BULLISH | 4/10 | $3.50 | +57.7% | 12.6x |
+| **FUBO** | BEARISH | 4/10 | $4.91 | -0.8% | 0.8x |
+| **PLBY** | BEARISH | 3/10 | $0.82 | -1.4% | 3.4x |
+| **ALMS** | BULLISH | 3/10 | $4.15 | +26.1% | 2.8x |
+| **SDOT** | BEARISH | 3/10 | $1.23 | -15.8% | 0.3x |
+| **LX** | BULLISH | 3/10 | $0.78 | +12.7% | 2.4x |
+| **JBLU** | BULLISH | 3/10 | $3.67 | +14.7% | 1.5x |
+| **SERV** | BULLISH | 3/10 | $2.06 | +4.3% | 2.3x |
+| **PARA** | BEARISH | 3/10 | $2.07 | -5.5% | 0.1x |
+| **CD** | BULLISH | 2/10 | $3.92 | +10.1% | 3.4x |
+| **PZG** | BEARISH | 2/10 | $0.85 | +3.4% | 1.3x |
+| **DH** | BULLISH | 2/10 | $1.59 | +13.6% | 1.5x |
+| **IQ** | BULLISH | 2/10 | $0.61 | +14.5% | 0.8x |
+| **RERE** | BULLISH | 2/10 | $4.11 | +7.0% | 1.9x |
+| **APUS** | BEARISH | 1/10 | $3.30 | -22.4% | 0.2x |
+| **TIGR** | BULLISH | 1/10 | $4.50 | +2.0% | 0.7x |
+| **SMRT** | BULLISH | 1/10 | $1.64 | +1.9% | 1.1x |
+| **JOBY** | BULLISH | 1/10 | $3.67 | +4.6% | 0.7x |
+| **CCLD** | BULLISH | 1/10 | $2.14 | +0.5% | 0.9x |
+| **SEAT** | BULLISH | 1/10 | $1.25 | -8.4% | 0.0x |
+| **ATNM** | BULLISH | 1/10 | $0.85 | +3.8% | 0.5x |
+| **SLDP** | BULLISH | 1/10 | $1.53 | -1.0% | 0.7x |
+| **ACHR** | BEARISH | 1/10 | $3.17 | -0.6% | 0.7x |
+| **PDYN** | BULLISH | 1/10 | $3.18 | +0.2% | 0.5x |
 
-### CODX · BEARISH 9/10
-- News ~: Co-Sara Diagnostics’ tuberculosis test receives clearance in India [clinical/FDA]
-- 8-K just filed with the SEC (271m ago)
-- New 8-K filed 2026-12-10 (material event)
-- Down 42% today
-- Volume 8.2x normal
-- StockTwits 43% bullish (7 tagged posts)
-- Short interest 23% of float (squeeze fuel)
-- Volume today = 8.9x the entire float
-- Low float: 0.4M shares (moves fast both ways)
-- ⚠️ Dilution filing(s) in last 30d: 424B3, 424B5, S-3/A
-- ⚠️ Under $1: delisting risk, wide spreads
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+### CABO · BULLISH 7/10
+- 8-K just filed with the SEC (298m ago)
+- New 8-K filed 2026-12-11 (material event)
+- Up 149% today
+- Volume 79.1x normal
+- StockTwits 93% bullish (14 tagged posts)
+- Short interest 42% of float (squeeze fuel)
+- Volume today = 11.8x the entire float
+- Low float: 4.5M shares (moves fast both ways)
 - _Track record at this strength: not enough data yet (2 graded calls). Treat as unproven._
 
-### GOVX · BEARISH 6/10
-- 8-K just filed with the SEC (258m ago)
-- New 8-K filed 2026-12-10 (material event)
-- Down 21% today
-- StockTwits 83% bullish (12 tagged posts)
-- Short interest 23% of float (squeeze fuel)
-- Volume today = 0.8x the entire float
-- Low float: 0.5M shares (moves fast both ways)
-- ⚠️ Dilution filing(s) in last 30d: 424B4, S-1/A
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: 35% hit next day (n=48), 40% after 5 days (n=40)_
-
-### NRXP · BULLISH 6/10
-- Up 16% today
+### MEI · BULLISH 7/10
+- News +: Methode (MEI) Q2 2027 Earnings Call Transcript [earnings/guidance]
+- New 8-K filed 2026-12-09 (material event)
+- Up 24% today
+- Volume 11.9x normal
 - StockTwits 100% bullish (15 tagged posts)
-- Short interest 26% of float (squeeze fuel)
-- _Track record at this strength: 36% hit next day (n=66), 43% after 5 days (n=53)_
+- _Track record at this strength: not enough data yet (2 graded calls). Treat as unproven._
 
-### PDC · BULLISH 5/10
-- Up 90% today
-- Volume 138.4x normal
-- StockTwits 100% bullish (12 tagged posts)
+### OPTU · BEARISH 5/10
+- News -: Optimum Communications Stock Plunges as Much as 25% After Hours on a Chapter 11 Report [bankruptcy/restructuring]
+- New 8-K filed 2026-12-01 (material event)
+- Down 38% today
+- Volume 2.3x normal
+- StockTwits 56% bullish (9 tagged posts)
+- Short interest 45% of float (squeeze fuel)
+- ⚠️ News: bankruptcy / restructuring
 - ⚠️ Under $1: delisting risk, wide spreads
-- _Track record at this strength: 36% hit next day (n=66), 43% after 5 days (n=53)_
+- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- _Track record at this strength: 41% hit next day (n=54), 41% after 5 days (n=41)_
 
-### VNDA · BULLISH 5/10
-- News +: Bausch Health Proposes To Acquire Vanda Pharmaceuticals - Schizophrenia Drug Central To Investment Thesis [M&A/buyout]
-- News -: Vanda rejects Bausch Health takeover bid, adopts poison pill [M&A/buyout]
-- New 8-K filed 2026-11-20 (material event)
-- Up 33% today
-- Volume 20.4x normal
-- StockTwits 100% bullish (8 tagged posts)
-- Volume today = 0.5x the entire float
-- _Track record at this strength: 36% hit next day (n=66), 43% after 5 days (n=53)_
+### ANNX · BULLISH 5/10
+- News +: ANNX Reports Positive Regulatory Updates for Tanruprubart in GBS [clinical/FDA]
+- Up 18% today
+- Volume 2.8x normal
+- StockTwits 100% bullish (9 tagged posts)
+- _Track record at this strength: 36% hit next day (n=70), 43% after 5 days (n=53)_
 
-### AUID · BEARISH 4/10
-- 8-K just filed with the SEC (275m ago)
+### OLOX · BULLISH 4/10
+- News ~: BC-Most Active Stocks [market recap/noise]
+- 8-K just filed with the SEC (258m ago)
+- New 8-K filed 2026-12-11 (material event)
+- Up 23% today
+- Volume 70.9x normal
+- StockTwits 94% bullish (17 tagged posts)
+- ⚠️ Under $1: delisting risk, wide spreads
+- _Track record at this strength: 36% hit next day (n=70), 43% after 5 days (n=53)_
+
+### SFIX · BULLISH 4/10
+- News +: Stitch Fix shares surge after first-quarter earnings beat and upbeat revenue outlook [earnings/guidance]
+- News +: Stitch Fix Stock Jumps as It Promises Positive Free Cash Flow [product/business update]
 - New 8-K filed 2026-12-10 (material event)
-- StockTwits 88% bullish (24 tagged posts)
-- Volume today = 1.4x the entire float
+- Up 58% today
+- Volume 12.6x normal
+- StockTwits 56% bullish (16 tagged posts)
+- _Track record at this strength: 36% hit next day (n=70), 43% after 5 days (n=53)_
+
+### FUBO · BEARISH 4/10
+- 8-K just filed with the SEC (258m ago)
+- New 8-K filed 2026-12-11 (material event)
+- StockTwits 38% bullish (13 tagged posts)
+- Short interest 25% of float (squeeze fuel)
+- ⚠️ Dilution filing(s) in last 30d: S-3
+- _Track record at this strength: 41% hit next day (n=54), 41% after 5 days (n=41)_
+
+### PLBY · BEARISH 3/10
+- 8-K just filed with the SEC (298m ago)
+- New 8-K filed 2026-12-11 (material event)
+- Volume 3.4x normal
+- StockTwits 91% bullish (11 tagged posts)
 - ⚠️ Dilution filing(s) in last 30d: 424B5
 - ⚠️ Under $1: delisting risk, wide spreads
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: 35% hit next day (n=48), 40% after 5 days (n=40)_
-
-### NTHI · BULLISH 3/10
-- 8-K just filed with the SEC (266m ago)
-- New 8-K filed 2026-12-10 (material event)
-- Up 24% today
-- StockTwits 100% bullish (5 tagged posts)
-- Low float: 9.5M shares (moves fast both ways)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### VUZI · BULLISH 3/10
-- New 8-K filed 2026-11-13 (material event)
-- Volume 3.4x normal
-- StockTwits 100% bullish (7 tagged posts)
-- Short interest 27% of float (squeeze fuel)
+### ALMS · BULLISH 3/10
+- News ~: OrbiMed-backed Pinnacle reverse merges; Novo Foundation taps new CEO [bankruptcy/restructuring]
+- New 8-K filed 2026-12-09 (material event)
+- Up 26% today
+- Volume 2.8x normal
+- StockTwits 93% bullish (14 tagged posts)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### LAES · BULLISH 3/10
-- News +: SEALSQ Soars 19% on Long-Term Texas Instruments Deal as TI Plans to “Offer Discrete Security Products” [contract/partnership]
-- News ~: Why Is Texas Instruments (TXN) Adding Post Quantum Security To Its Chips? [contract/partnership]
-- Up 11% today
-- StockTwits 87% bullish (15 tagged posts)
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### LCID · BULLISH 3/10
-- News ~: Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets [market recap/noise]
-- News ~: Rivian Just Rose 4% After Needham’s Chris Pierce Called Its Vertical Integration a ‘Durable Competitive Advant [analyst/price target]
-- New 8-K filed 2026-12-08 (material event)
-- Up 11% today
-- StockTwits 72% bullish (18 tagged posts)
-- Short interest 64% of float (squeeze fuel)
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### MOBX · BEARISH 2/10
-- New 8-K filed 2026-11-23 (material event)
-- Up 21% today
-- Volume 141.8x normal
-- Reddit mentions 12 (24h ago: 3)
-- StockTwits 86% bullish (7 tagged posts)
-- Volume today = 24.9x the entire float
-- Low float: 1.6M shares (moves fast both ways)
+### SDOT · BEARISH 3/10
+- 8-K just filed with the SEC (288m ago)
+- New 8-K filed 2026-12-11 (material event)
+- Down 16% today
+- StockTwits 100% bullish (14 tagged posts)
+- Low float: 1.4M shares (moves fast both ways)
 - ⚠️ Dilution filing(s) in last 30d: 424B3
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### PETS · BULLISH 2/10
-- New 8-K filed 2026-12-03 (material event)
-- Up 18% today
-- StockTwits 86% bullish (7 tagged posts)
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### BKKT · BULLISH 2/10
-- 8-K just filed with the SEC (236m ago)
-- New 8-K filed 2026-12-10 (material event)
-- StockTwits 100% bullish (13 tagged posts)
-- Short interest 40% of float (squeeze fuel)
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### LCTX · BEARISH 2/10
-- 8-K just filed with the SEC (266m ago)
-- New 8-K filed 2026-12-10 (material event)
-- Down 5% today
-- StockTwits 100% bullish (11 tagged posts)
-- ⚠️ Dilution filing(s) in last 30d: S-3
+### LX · BULLISH 3/10
+- News ~: Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading [market recap/noise]
+- Up 13% today
+- Volume 2.4x normal
+- StockTwits 100% bullish (15 tagged posts)
 - ⚠️ Under $1: delisting risk, wide spreads
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### JBLU · BULLISH 3/10
+- News ~: Airline stocks surge as oil prices fall to lowest point since August [market recap/noise]
+- News ~: JetBlue Airways (JBLU) is Suddenly On Fire. Here’s What Investors Should Know [market recap/noise]
+- Up 15% today
+- StockTwits 83% bullish (18 tagged posts)
+- Short interest 32% of float (squeeze fuel)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### SERV · BULLISH 3/10
+- News +: Serve Robotics stock rises on T-Mobile 5G partnership [contract/partnership]
+- Volume 2.3x normal
+- StockTwits 80% bullish (10 tagged posts)
+- Short interest 35% of float (squeeze fuel)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### PARA · BEARISH 3/10
+- 8-K just filed with the SEC (238m ago)
+- New 8-K filed 2026-12-11 (material event)
+- Down 5% today
+- StockTwits 83% bullish (6 tagged posts)
+- Low float: 0.7M shares (moves fast both ways)
+- ⚠️ Dilution filing(s) in last 30d: 424B3, 424B5
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### GT · BULLISH 2/10
-- 8-K just filed with the SEC (297m ago)
-- New 8-K filed 2026-12-10 (material event)
-- StockTwits 100% bullish (11 tagged posts)
-- Short interest 21% of float (squeeze fuel)
+### CD · BULLISH 2/10
+- New 8-K filed 2026-11-27 (material event)
+- Up 10% today
+- Volume 3.4x normal
+- StockTwits 67% bullish (12 tagged posts)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
 ## Track record (does it actually work?)
@@ -166,12 +175,12 @@ A **hit** = price moved at least 5% in the called direction. Graded from the pri
 | Lean | Strength | Next-day hits | Avg next-day move | 5-day hits | Avg 5-day move |
 |---|---|---|---|---|---|
 | BULLISH | 1-3 | - | - | - | - |
-| BULLISH | 4-6 | 24/66 (36%) | +2.3% | 23/53 (43%) | +11.8% |
+| BULLISH | 4-6 | 25/70 (36%) | +2.1% | 23/53 (43%) | +11.8% |
 | BULLISH | 7-8 | 0/2 (0%) | -9.4% | 2/2 (100%) | +23.2% |
 | BULLISH | 9-10 | 0/1 (0%) | -6.6% | 0/1 (0%) | -0.9% |
 | BEARISH | 1-3 | - | - | - | - |
-| BEARISH | 4-6 | 17/48 (35%) | +2.4% | 16/40 (40%) | +42.8% |
-| BEARISH | 7-8 | 3/7 (43%) | -7.0% | 3/6 (50%) | +490.8% |
+| BEARISH | 4-6 | 22/54 (41%) | +0.5% | 17/41 (41%) | +41.0% |
+| BEARISH | 7-8 | 3/8 (38%) | -6.0% | 3/6 (50%) | +490.8% |
 | BEARISH | 9-10 | 1/2 (50%) | -13.6% | 1/2 (50%) | -28.5% |
 
 > Rough guide: under ~20 calls in a row, the numbers are mostly noise. A bucket is only worth trusting if it beats 50% hits **and** the average move points the right way over many calls.
