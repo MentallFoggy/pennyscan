@@ -1,158 +1,153 @@
 # Penny stock scanner
-_Last scan: Wed Dec 16, 02:23 PM ET · 40 stocks checked · 168 calls logged so far_
+_Last scan: Wed Dec 16, 08:01 PM ET · 40 stocks checked · 172 calls logged so far_
 
 ## Current signals
 
 | Ticker | Lean | Strength | Price | Today | Volume |
 |---|---|---|---|---|---|
-| **USAR** | BEARISH | 6/10 | $4.47 | -4.8% | 2.3x |
-| **LIDR** | BULLISH | 5/10 | $1.11 | +88.6% | 521.6x |
-| **CANG** | BULLISH | 5/10 | $1.52 | +44.8% | 21.6x |
-| **GANX** | BULLISH | 5/10 | $0.91 | +5.0% | 10.8x |
-| **JTAI** | BEARISH | 5/10 | $0.28 | -22.0% | 5.2x |
-| **CSAI** | BULLISH | 4/10 | $0.73 | +92.0% | 110.4x |
-| **SRFM** | BULLISH | 4/10 | $0.38 | +24.9% | 4.5x |
-| **ACET** | BEARISH | 4/10 | $1.56 | -21.9% | 2.3x |
-| **TMC** | BULLISH | 4/10 | $1.97 | +4.8% | 2.3x |
-| **TGEN** | BULLISH | 3/10 | $1.85 | +11.4% | 57.5x |
-| **LAES** | BEARISH | 3/10 | $2.85 | -28.7% | 1.6x |
-| **KLTR** | BULLISH | 3/10 | $1.22 | +14.6% | 3.1x |
-| **SES** | BULLISH | 3/10 | $0.43 | +21.7% | 1.9x |
-| **IHRT** | BULLISH | 3/10 | $0.40 | +11.2% | 2.2x |
-| **XLAB** | BEARISH | 3/10 | $2.03 | -7.3% | 0.3x |
-| **UAA** | BULLISH | 3/10 | $4.10 | +4.9% | 2.2x |
-| **OLB** | BEARISH | 2/10 | $0.22 | +75.7% | 316.3x |
-| **SID** | BULLISH | 2/10 | $0.46 | +5.5% | 3.6x |
-| **BSEM** | BEARISH | 2/10 | $0.58 | +9.5% | 0.9x |
-| **PDSB** | BEARISH | 2/10 | $0.49 | -3.4% | 0.6x |
-| **LAR** | BULLISH | 2/10 | $3.48 | +8.2% | 2.1x |
-| **KITT** | BULLISH | 1/10 | $0.71 | +15.3% | 2.1x |
-| **AVAT** | BULLISH | 1/10 | $0.62 | +15.6% | 1.9x |
-| **IEP** | BEARISH | 1/10 | $1.92 | -17.2% | 1.0x |
+| **CANG** | BULLISH | 6/10 | $1.44 | +37.1% | 7.2x |
+| **LIDR** | BULLISH | 5/10 | $1.13 | +92.8% | 434.7x |
+| **DBI** | BULLISH | 5/10 | $3.52 | +9.7% | 4.5x |
+| **FUBO** | BEARISH | 5/10 | $4.47 | -6.5% | 2.4x |
+| **SRFM** | BULLISH | 4/10 | $0.40 | +29.6% | 10.5x |
+| **AESI** | BULLISH | 4/10 | $5.45 | +14.5% | 3.3x |
+| **CABA** | BULLISH | 4/10 | $0.35 | +14.7% | 2.0x |
+| **SES** | BULLISH | 3/10 | $0.45 | +25.0% | 3.1x |
+| **SID** | BULLISH | 3/10 | $0.48 | +10.1% | 3.5x |
+| **OGI** | BULLISH | 3/10 | $0.57 | -0.9% | 4.0x |
+| **KLTR** | BULLISH | 3/10 | $1.24 | +17.0% | 2.4x |
+| **CABO** | BULLISH | 3/10 | $2.31 | -25.0% | 1.4x |
+| **FFR** | BULLISH | 3/10 | $0.59 | +13.0% | 0.5x |
+| **RUM** | BULLISH | 3/10 | $4.27 | +4.4% | 0.7x |
+| **AQST** | BULLISH | 3/10 | $4.09 | -9.9% | 2.1x |
+| **CCOI** | BULLISH | 2/10 | $3.35 | +36.2% | 1.3x |
+| **AMC** | BULLISH | 2/10 | $3.50 | -9.7% | 3.4x |
+| **PSFE** | BEARISH | 2/10 | $2.45 | -4.7% | 3.7x |
+| **LAES** | BEARISH | 2/10 | $3.01 | -24.8% | 1.5x |
+| **KOS** | BULLISH | 2/10 | $1.46 | +9.8% | 3.1x |
+| **RCAT** | BEARISH | 1/10 | $1.90 | +2.5% | 0.5x |
+| **TWI** | BULLISH | 1/10 | $4.19 | +3.7% | 3.0x |
+| **CD** | BULLISH | 1/10 | $5.00 | +14.9% | 1.3x |
 
-### USAR · BEARISH 6/10
-- News +: UUUU's European Magnet Expansion: A Rare Earth Growth Opportunity? [expansion]
-- News +: USA Rare Earth (USAR) Completes $300 Million Equity Raise To Fund 2027 Expansion [expansion]
-- New 8-K filed 2026-12-14 (material event)
-- Volume 2.3x normal
-- ⚠️ Dilution filing(s) in last 30d: 424B5
-- _Track record at this strength: 42% hit next day (n=62), 50% after 5 days (n=54)_
+### CANG · BULLISH 6/10
+- Up 37% today
+- Volume 7.2x normal
+- StockTwits 100% bullish (16 tagged posts)
+- Short interest 21% of float (squeeze fuel)
+- _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
 ### LIDR · BULLISH 5/10
-- News +: AEye Signs Five-Year Lidar Supply Agreement with Anduril Industries as Deliveries Set to Begin in 2027 [contract/partnership]
-- News ~: BC-Most Active Stocks [market recap/noise]
+- News +: AEye Signs Five-Year Lidar Supply Agreement with Anduril Industries as Deliveries Set to Begin in 2027
+- News +: BC-Most Active Stocks
 - New 8-K filed 2026-12-02 (material event)
-- Up 89% today
-- Volume 521.6x normal
-- StockTwits 80% bullish (10 tagged posts)
+- Up 93% today
+- Volume 434.7x normal
+- StockTwits 46% bullish (13 tagged posts)
+- Volume today = 4.7x the entire float
 - _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
-### CANG · BULLISH 5/10
-- Up 45% today
-- Volume 21.6x normal
-- StockTwits 100% bullish (15 tagged posts)
+### DBI · BULLISH 5/10
+- New 8-K filed 2026-12-08 (material event)
+- Up 10% today
+- Volume 4.5x normal
+- StockTwits 100% bullish (10 tagged posts)
+- Short interest 38% of float (squeeze fuel)
 - _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
-### GANX · BULLISH 5/10
-- News +: Gain Therapeutics Reports 87.1% Median Reduction in Parkinson’s Biomarker After 12 Months of Rexaceract Treatm [clinical/FDA]
-- New 8-K filed 2026-12-16 (material event)
-- Up 5% today
-- Volume 10.8x normal
-- StockTwits 100% bullish (14 tagged posts)
-- ⚠️ Under $1: delisting risk, wide spreads
-- _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
-
-### JTAI · BEARISH 5/10
-- 8-K just filed with the SEC (351m ago)
-- New 8-K filed 2026-12-16 (material event)
-- Down 22% today
-- Volume 5.2x normal
-- StockTwits 100% bullish (5 tagged posts)
-- ⚠️ Dilution filing(s) in last 30d: 424B5
-- ⚠️ Under $1: delisting risk, wide spreads
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+### FUBO · BEARISH 5/10
+- New 8-K filed 2026-12-11 (material event)
+- Down 7% today
+- Volume 2.4x normal
+- StockTwits 54% bullish (13 tagged posts)
+- Short interest 25% of float (squeeze fuel)
+- ⚠️ Dilution filing(s) in last 30d: S-3
 - _Track record at this strength: 42% hit next day (n=62), 50% after 5 days (n=54)_
-
-### CSAI · BULLISH 4/10
-- News +: Cloudastructure Agrees to Acquire Paramount Helium [M&A/buyout]
-- News ~: BC-Most Active Stocks [market recap/noise]
-- 8-K just filed with the SEC (218m ago)
-- New 8-K filed 2026-12-16 (material event)
-- Up 92% today
-- Volume 110.4x normal
-- StockTwits 58% bullish (19 tagged posts)
-- ⚠️ Under $1: delisting risk, wide spreads
-- _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
 ### SRFM · BULLISH 4/10
-- News ~: Exclusive-US airlines seek higher subsidies for small-town flights as fuel costs soar [market recap/noise]
-- Up 25% today
-- Volume 4.5x normal
-- StockTwits 93% bullish (14 tagged posts)
+- Up 30% today
+- Volume 10.5x normal
+- StockTwits 88% bullish (17 tagged posts)
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
-### ACET · BEARISH 4/10
-- News -: Adicet Bio Announces 43% Workforce Reduction and Shifts Development Focus to In Vivo CAR-T Therapies [bankruptcy/restructuring]
-- News -: Adicet cuts staff, gives up on autoimmune cell therapy [bankruptcy/restructuring]
-- New 8-K filed 2026-12-16 (material event)
-- Down 22% today
-- Volume 2.3x normal
-- ⚠️ News: bankruptcy / restructuring
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: 42% hit next day (n=62), 50% after 5 days (n=54)_
-
-### TMC · BULLISH 4/10
-- News +: Why Is TMC the metals company Stock Surging Today? [legal/regulatory]
-- News +: TMC shares jump 13% after NOAA certifies deep-sea mining application [legal/regulatory]
-- New 8-K filed 2026-12-16 (material event)
-- Volume 2.3x normal
-- StockTwits 96% bullish (23 tagged posts)
+### AESI · BULLISH 4/10
+- New 8-K filed 2026-12-03 (material event)
+- Up 14% today
+- Volume 3.3x normal
+- StockTwits 82% bullish (11 tagged posts)
+- Short interest 34% of float (squeeze fuel)
 - _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
-### TGEN · BULLISH 3/10
-- New 8-K filed 2026-12-16 (material event)
-- Up 11% today
-- Volume 57.5x normal
-- StockTwits 80% bullish (10 tagged posts)
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### LAES · BEARISH 3/10
-- News -: SEALSQ stock drops 25% after $150M share offering at $3.00 [offering/dilution]
-- News -: SEALSQ Sinks 23% on $150 Million Registered Direct Offering After 18% Rally [offering/dilution]
-- Down 29% today
-- StockTwits 69% bullish (13 tagged posts)
-- ⚠️ News: company is raising money (dilution)
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### KLTR · BULLISH 3/10
+### CABA · BULLISH 4/10
+- New 8-K filed 2026-12-14 (material event)
 - Up 15% today
-- Volume 3.1x normal
-- StockTwits 100% bullish (8 tagged posts)
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+- Volume 2.0x normal
+- StockTwits 100% bullish (16 tagged posts)
+- Short interest 21% of float (squeeze fuel)
+- ⚠️ Under $1: delisting risk, wide spreads
+- _Track record at this strength: 32% hit next day (n=79), 34% after 5 days (n=70)_
 
 ### SES · BULLISH 3/10
 - New 8-K filed 2026-12-11 (material event)
-- Up 22% today
+- Up 25% today
+- Volume 3.1x normal
 - StockTwits 100% bullish (23 tagged posts)
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### IHRT · BULLISH 3/10
-- Up 11% today
-- Volume 2.2x normal
-- StockTwits 100% bullish (14 tagged posts)
+### SID · BULLISH 3/10
+- News ~: 3 Things to Know About Siderúrgica Nacional's Q3
+- Up 10% today
+- Volume 3.5x normal
+- StockTwits 94% bullish (18 tagged posts)
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### XLAB · BEARISH 3/10
-- 8-K just filed with the SEC (198m ago)
+### OGI · BULLISH 3/10
+- News +: Organigram Global Inc (OGI) (Q4 2026) Earnings Call Highlights: Record Revenue and Cash Flow ... [record revenue]
+- News ~: What Organigram Global (OGI) Said on Its Q4 Earnings Call
+- Volume 4.0x normal
+- StockTwits 86% bullish (7 tagged posts)
+- ⚠️ Under $1: delisting risk, wide spreads
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### KLTR · BULLISH 3/10
+- Up 17% today
+- Volume 2.4x normal
+- StockTwits 100% bullish (9 tagged posts)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### CABO · BULLISH 3/10
+- New 8-K filed 2026-12-11 (material event)
+- Down 25% today
+- StockTwits 100% bullish (17 tagged posts)
+- Short interest 42% of float (squeeze fuel)
+- Volume today = 1.1x the entire float
+- Low float: 4.5M shares (moves fast both ways)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### FFR · BULLISH 3/10
+- 8-K just filed with the SEC (180m ago)
 - New 8-K filed 2026-12-16 (material event)
-- Down 7% today
-- StockTwits 93% bullish (15 tagged posts)
-- ⚠️ Dilution filing(s) in last 30d: 424B3
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- Up 13% today
+- StockTwits 89% bullish (18 tagged posts)
+- Short interest 204% of float (squeeze fuel)
+- Low float: 8.8M shares (moves fast both ways)
+- ⚠️ Under $1: delisting risk, wide spreads
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### RUM · BULLISH 3/10
+- 8-K just filed with the SEC (230m ago)
+- New 8-K filed 2026-12-16 (material event)
+- StockTwits 94% bullish (18 tagged posts)
+- Short interest 22% of float (squeeze fuel)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### AQST · BULLISH 3/10
+- News +: ETON Stock Soars 296.3% This Year: Is There More Room for Growth? [expands]
+- Down 10% today
+- Volume 2.1x normal
+- Short interest 28% of float (squeeze fuel)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
 ## Track record (does it actually work?)
