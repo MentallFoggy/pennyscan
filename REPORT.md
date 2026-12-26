@@ -1,26 +1,25 @@
 # Penny stock scanner
-_Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so far_
+_Last scan: Fri Dec 25, 08:38 PM ET · 40 stocks checked · 270 calls logged so far_
 
 ## Current signals
 
 | Ticker | Lean | Strength | Price | Today | Volume |
 |---|---|---|---|---|---|
+| **CMRC** | BULLISH | 7/10 | $4.16 | +28.0% | 47.6x |
 | **TEAD** | BULLISH | 6/10 | $0.18 | +69.4% | 903.4x |
 | **AUUD** | BEARISH | 6/10 | $0.56 | -6.7% | 0.0x |
-| **CMRC** | BULLISH | 5/10 | $4.16 | +28.0% | 47.6x |
 | **RIME** | BEARISH | 5/10 | $0.11 | +0.0% | 22.4x |
 | **NCPL** | BULLISH | 5/10 | $0.50 | +7.0% | 0.6x |
-| **RGP** | BULLISH | 4/10 | $2.87 | +42.1% | 15.8x |
 | **XRX** | BULLISH | 4/10 | $1.31 | +12.0% | 2.5x |
 | **EOSE** | BULLISH | 4/10 | $1.72 | +17.0% | 1.5x |
 | **JUNS** | BULLISH | 3/10 | $3.91 | +33.0% | 2.7x |
 | **HUMA** | BULLISH | 3/10 | $0.55 | +26.5% | 2.9x |
 | **OGI** | BULLISH | 3/10 | $0.61 | +18.7% | 2.6x |
-| **AUMBF** | BULLISH | 3/10 | $0.22 | +3.3% | 0.5x |
 | **RR** | BULLISH | 3/10 | $0.76 | +15.3% | 1.5x |
 | **ENVX** | BULLISH | 3/10 | $1.39 | +16.8% | 1.1x |
 | **RILY** | BEARISH | 3/10 | $2.30 | +1.8% | 0.3x |
 | **CTOR** | BEARISH | 3/10 | $0.55 | -3.0% | 0.2x |
+| **RGP** | BULLISH | 2/10 | $2.87 | +42.1% | 15.8x |
 | **CABO** | BEARISH | 2/10 | $1.00 | -60.2% | 0.4x |
 | **SRXH** | BEARISH | 2/10 | $0.40 | -14.3% | 4.6x |
 | **BTCS** | BULLISH | 2/10 | $0.57 | +7.5% | 0.8x |
@@ -32,11 +31,20 @@ _Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so 
 | **SKYX** | BULLISH | 2/10 | $0.52 | +5.3% | 0.6x |
 | **ASPI** | BULLISH | 2/10 | $2.64 | -4.9% | 0.3x |
 | **STKE** | BULLISH | 2/10 | $0.71 | +9.7% | 1.8x |
+| **ISPC** | BEARISH | 2/10 | $1.48 | +4.2% | 0.0x |
 | **RLMD** | BULLISH | 1/10 | $3.41 | +2.1% | 0.6x |
 | **ZVIA** | BULLISH | 1/10 | $1.02 | +5.2% | 0.3x |
 | **UPXI** | BULLISH | 1/10 | $0.29 | +1.4% | 0.6x |
 | **SUIG** | BULLISH | 1/10 | $0.54 | -1.8% | 0.5x |
 | **ELTP** | BULLISH | 1/10 | $0.27 | +0.0% | 0.6x |
+
+### CMRC · BULLISH 7/10
+- News +: Commerce.com (CMRC) Stock Sees Fair Value Cut As Analysts Align With Take Private Deal
+- New 8-K filed 2026-12-23 (material event)
+- Up 28% today
+- Volume 47.6x normal
+- StockTwits 100% bullish (13 tagged posts)
+- _Track record at this strength: not enough data yet (9 graded calls). Treat as unproven._
 
 ### TEAD · BULLISH 6/10
 - New 8-K filed 2026-12-11 (material event)
@@ -50,19 +58,12 @@ _Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so 
 ### AUUD · BEARISH 6/10
 - New 8-K filed 2026-12-23 (material event)
 - Down 7% today
-- StockTwits 0% bullish (8 tagged posts)
+- StockTwits 0% bullish (9 tagged posts)
 - Low float: 0.5M shares (moves fast both ways)
 - ⚠️ Dilution filing(s) in last 30d: 424B4, S-1, S-1/A
 - ⚠️ Under $1: delisting risk, wide spreads
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: 41% hit next day (n=81), 44% after 5 days (n=70)_
-
-### CMRC · BULLISH 5/10
-- New 8-K filed 2026-12-23 (material event)
-- Up 28% today
-- Volume 47.6x normal
-- StockTwits 100% bullish (12 tagged posts)
-- _Track record at this strength: 26% hit next day (n=135), 34% after 5 days (n=96)_
 
 ### RIME · BEARISH 5/10
 - New 8-K filed 2026-12-23 (material event)
@@ -84,13 +85,6 @@ _Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so 
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: 26% hit next day (n=135), 34% after 5 days (n=96)_
 
-### RGP · BULLISH 4/10
-- News +: Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally
-- New 8-K filed 2026-12-23 (material event)
-- Up 42% today
-- Volume 15.8x normal
-- _Track record at this strength: 26% hit next day (n=135), 34% after 5 days (n=96)_
-
 ### XRX · BULLISH 4/10
 - Up 12% today
 - Volume 2.5x normal
@@ -101,7 +95,7 @@ _Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so 
 ### EOSE · BULLISH 4/10
 - News +: Why Eos Energy Enterprises  Stock Soared 17% Higher Today
 - Up 17% today
-- StockTwits 100% bullish (14 tagged posts)
+- StockTwits 100% bullish (16 tagged posts)
 - Short interest 39% of float (squeeze fuel)
 - _Track record at this strength: 26% hit next day (n=135), 34% after 5 days (n=96)_
 
@@ -127,21 +121,16 @@ _Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so 
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### AUMBF · BULLISH 3/10
-- News +: 1911 Gold Enters Into US$10 Million Gold Stream With Auramet, Including a Buyback Option [buyback]
-- ⚠️ Under $1: delisting risk, wide spreads
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
 ### RR · BULLISH 3/10
 - New 8-K filed 2026-12-16 (material event)
 - Up 15% today
-- StockTwits 100% bullish (12 tagged posts)
+- StockTwits 100% bullish (13 tagged posts)
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
 ### ENVX · BULLISH 3/10
 - Up 17% today
-- StockTwits 92% bullish (13 tagged posts)
+- StockTwits 92% bullish (12 tagged posts)
 - Short interest 27% of float (squeeze fuel)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
@@ -150,6 +139,20 @@ _Last scan: Fri Dec 25, 04:29 PM ET · 40 stocks checked · 270 calls logged so 
 - StockTwits 50% bullish (6 tagged posts)
 - ⚠️ Dilution filing(s) in last 30d: 424B3
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### CTOR · BEARISH 3/10
+- New 8-K filed 2026-12-23 (material event)
+- StockTwits 60% bullish (5 tagged posts)
+- ⚠️ Dilution filing(s) in last 30d: 424B3, 424B5
+- ⚠️ Under $1: delisting risk, wide spreads
+- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### RGP · BULLISH 2/10
+- New 8-K filed 2026-12-23 (material event)
+- Up 42% today
+- Volume 15.8x normal
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
 ## Track record (does it actually work?)
