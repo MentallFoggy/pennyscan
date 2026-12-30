@@ -1,154 +1,155 @@
 # Penny stock scanner
-_Last scan: Wed Dec 30, 11:54 AM ET · 40 stocks checked · 290 calls logged so far_
+_Last scan: Wed Dec 30, 05:43 PM ET · 40 stocks checked · 292 calls logged so far_
 
 ## Current signals
 
 | Ticker | Lean | Strength | Price | Today | Volume |
 |---|---|---|---|---|---|
-| **DJT** | BEARISH | 6/10 | $1.68 | -8.2% | 3.3x |
-| **TE** | BEARISH | 5/10 | $0.56 | -8.3% | 2.3x |
-| **OBAI** | BEARISH | 4/10 | $0.13 | -13.4% | 51.2x |
-| **GCTS** | BULLISH | 4/10 | $1.51 | +15.9% | 7.7x |
-| **ABUS** | BULLISH | 4/10 | $3.03 | -3.8% | 2.1x |
-| **OXBR** | BULLISH | 3/10 | $0.56 | +5.2% | 20.8x |
-| **NWCL** | BEARISH | 3/10 | $4.38 | +19.1% | 1.9x |
-| **STI** | BEARISH | 3/10 | $2.85 | +2.2% | 0.4x |
-| **FRMI** | BEARISH | 2/10 | $1.83 | -12.3% | 3.0x |
-| **FFAI** | BEARISH | 2/10 | $1.92 | -43.9% | 1.6x |
-| **SOC** | BULLISH | 2/10 | $0.73 | +6.1% | 1.4x |
-| **RFL** | BEARISH | 1/10 | $1.16 | -26.6% | 2.9x |
-| **BTGO** | BEARISH | 1/10 | $3.09 | -12.6% | 1.4x |
-| **PCT** | BULLISH | 1/10 | $2.01 | -0.2% | 1.0x |
-| **XPOF** | BULLISH | 1/10 | $4.87 | +2.7% | 2.2x |
+| **DJT** | BEARISH | 8/10 | $1.62 | -11.5% | 2.4x |
+| **GPUS** | BEARISH | 5/10 | $0.12 | -1.3% | 3.0x |
+| **SOC** | BULLISH | 5/10 | $0.75 | +9.1% | 1.7x |
+| **GCTS** | BULLISH | 3/10 | $1.54 | +18.5% | 3.8x |
+| **FFAI** | BEARISH | 3/10 | $2.11 | -38.3% | 1.1x |
+| **SRXH** | BEARISH | 3/10 | $0.33 | -8.1% | 1.8x |
+| **INO** | BEARISH | 3/10 | $1.28 | -6.7% | 1.7x |
+| **MPT** | BULLISH | 3/10 | $2.05 | +2.4% | 2.8x |
+| **ALXO** | BEARISH | 3/10 | $1.20 | +10.1% | 1.8x |
+| **GENK** | BEARISH | 3/10 | $0.56 | -2.6% | 0.1x |
+| **TRNR** | BULLISH | 2/10 | $1.17 | +4.5% | 3.6x |
+| **VEEA** | BULLISH | 2/10 | $2.84 | +33.9% | 0.2x |
+| **FMC** | BEARISH | 2/10 | $3.17 | -2.8% | 2.8x |
+| **NWCL** | BEARISH | 2/10 | $4.25 | +15.5% | 1.3x |
+| **MSAI** | BULLISH | 2/10 | $4.15 | +23.0% | 0.1x |
+| **TPVG** | BULLISH | 1/10 | $3.29 | -1.2% | 2.4x |
+| **XRX** | BULLISH | 1/10 | $1.33 | -13.1% | 1.8x |
+| **BZAI** | BULLISH | 1/10 | $0.22 | +11.3% | 0.1x |
+| **NUAI** | BEARISH | 1/10 | $4.40 | -15.6% | 1.2x |
 
-### DJT · BEARISH 6/10
+### DJT · BEARISH 8/10
 - News +: 3 US Social Media Stocks Facing New Youth Safety Rules
 - News ~: President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold
 - New 8-K filed 2026-12-17 (material event)
-- Down 8% today
-- Volume 3.3x normal
-- Reddit mentions 11 (24h ago: 5)
-- StockTwits 19% bullish (16 tagged posts)
+- Down 11% today
+- Volume 2.4x normal
+- Reddit mentions 16 (24h ago: 4)
+- StockTwits 17% bullish (6 tagged posts)
 - Short interest 21% of float (squeeze fuel)
 - ⚠️ Dilution filing(s) in last 30d: 424B3
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: 44% hit next day (n=89), 46% after 5 days (n=78)_
+- _Track record at this strength: not enough data yet (16 graded calls). Treat as unproven._
 
-### TE · BEARISH 5/10
-- New 8-K filed 2026-12-18 (material event)
-- Down 8% today
-- Volume 2.3x normal
-- Short interest 35% of float (squeeze fuel)
+### GPUS · BEARISH 5/10
+- 8-K just filed with the SEC (72m ago)
+- New 8-K filed 2026-12-30 (material event)
+- Volume 3.0x normal
 - ⚠️ Dilution filing(s) in last 30d: 424B5
 - ⚠️ Under $1: delisting risk, wide spreads
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: 44% hit next day (n=89), 46% after 5 days (n=78)_
 
-### OBAI · BEARISH 4/10
-- News +: BC-Most Active Stocks
-- 8-K just filed with the SEC (189m ago)
-- New 8-K filed 2026-12-30 (material event)
-- Down 13% today
-- Volume 51.2x normal
-- StockTwits 88% bullish (8 tagged posts)
-- ⚠️ Dilution filing(s) in last 30d: 424B4, S-1, S-1/A
+### SOC · BULLISH 5/10
+- New 8-K filed 2026-12-29 (material event)
+- Up 9% today
+- StockTwits 100% bullish (12 tagged posts)
+- Short interest 38% of float (squeeze fuel)
 - ⚠️ Under $1: delisting risk, wide spreads
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: 44% hit next day (n=89), 46% after 5 days (n=78)_
-
-### GCTS · BULLISH 4/10
-- Up 16% today
-- Volume 7.7x normal
-- StockTwits 100% bullish (20 tagged posts)
 - _Track record at this strength: 26% hit next day (n=161), 33% after 5 days (n=123)_
 
-### ABUS · BULLISH 4/10
-- News +: The Court Win Saved Moderna $3 A Share. The Stock Jumped $16 [patent]
-- News +: Moderna Rises 2% as BofA Calls Its $1.3 Billion Patent Win the “Cleanest Outcome” [patent]
-- New 8-K filed 2026-12-29 (material event)
-- Volume 2.1x normal
-- StockTwits 100% bullish (5 tagged posts)
-- Short interest 21% of float (squeeze fuel)
-- _Track record at this strength: 26% hit next day (n=161), 33% after 5 days (n=123)_
-
-### OXBR · BULLISH 3/10
-- 8-K just filed with the SEC (234m ago)
-- New 8-K filed 2026-12-30 (material event)
-- Up 5% today
-- Volume 20.8x normal
-- StockTwits 75% bullish (16 tagged posts)
-- Volume today = 2.5x the entire float
-- Low float: 6.9M shares (moves fast both ways)
-- ⚠️ Under $1: delisting risk, wide spreads
+### GCTS · BULLISH 3/10
+- Up 18% today
+- Volume 3.8x normal
+- StockTwits 100% bullish (17 tagged posts)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### NWCL · BEARISH 3/10
-- Up 19% today
-- ⚠️ Dilution filing(s) in last 30d: 424B3
-- ⚠️ No news or chatter found: signal is price/volume only
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### STI · BEARISH 3/10
-- New 8-K filed 2026-12-29 (material event)
-- Low float: 4.5M shares (moves fast both ways)
-- ⚠️ Dilution filing(s) in last 30d: S-3
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- ⚠️ No news or chatter found: signal is price/volume only
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### FRMI · BEARISH 2/10
-- News -: Why Investors Lose Interest in Fermi (FRMI) Ahead of 2027 [terminat]
-- 8-K just filed with the SEC (187m ago)
-- New 8-K filed 2026-12-30 (material event)
-- Down 12% today
-- Volume 3.0x normal
-- StockTwits 93% bullish (14 tagged posts)
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### FFAI · BEARISH 2/10
+### FFAI · BEARISH 3/10
 - New 8-K filed 2026-12-23 (material event)
-- Down 44% today
+- Down 38% today
+- StockTwits 30% bullish (10 tagged posts)
 - Short interest 51% of float (squeeze fuel)
-- Volume today = 4.5x the entire float
+- Volume today = 8.4x the entire float
 - Low float: 0.1M shares (moves fast both ways)
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### SOC · BULLISH 2/10
-- New 8-K filed 2026-12-29 (material event)
-- Up 6% today
-- Short interest 38% of float (squeeze fuel)
-- ⚠️ Under $1: delisting risk, wide spreads
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
-
-### RFL · BEARISH 1/10
-- News -: Rafael Holdings stock drops 32% on $12M rights offering plan
-- 8-K just filed with the SEC (280m ago)
+### SRXH · BEARISH 3/10
+- 8-K just filed with the SEC (55m ago)
 - New 8-K filed 2026-12-30 (material event)
-- Down 27% today
-- Volume 2.9x normal
-- StockTwits 78% bullish (18 tagged posts)
+- Down 8% today
+- StockTwits 100% bullish (7 tagged posts)
+- ⚠️ Dilution filing(s) in last 30d: 424B3
+- ⚠️ Under $1: delisting risk, wide spreads
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### BTGO · BEARISH 1/10
-- News -: Bittensor Freezes Network as Roughly 229,000 TAO Drained From Five Accounts [halted]
-- New 8-K filed 2026-12-29 (material event)
-- Down 13% today
-- StockTwits 94% bullish (16 tagged posts)
+### INO · BEARISH 3/10
+- 8-K just filed with the SEC (98m ago)
+- New 8-K filed 2026-12-30 (material event)
+- Down 7% today
+- StockTwits 85% bullish (13 tagged posts)
+- ⚠️ Dilution filing(s) in last 30d: 424B5
+- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### PCT · BULLISH 1/10
-- News -: PCT DEADLINE ALERT: Faruqi & Faruqi, LLP Reminds PureCycle Technologies (NASDAQ: PCT) Investors of Securities  [class action, lawsuit]
-- Fresh press release 60m ago (straight from the wire)
-- StockTwits 100% bullish (21 tagged posts)
-- Short interest 44% of float (squeeze fuel)
+### MPT · BULLISH 3/10
+- New 8-K filed 2026-12-28 (material event)
+- Volume 2.8x normal
+- StockTwits 100% bullish (11 tagged posts)
+- Short interest 37% of float (squeeze fuel)
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
-### XPOF · BULLISH 1/10
-- Volume 2.2x normal
-- Short interest 43% of float (squeeze fuel)
+### ALXO · BEARISH 3/10
+- New 8-K filed 2026-12-08 (material event)
+- Up 10% today
+- ⚠️ Dilution filing(s) in last 30d: 424B5
+- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- ⚠️ No news or chatter found: signal is price/volume only
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### GENK · BEARISH 3/10
+- 8-K just filed with the SEC (98m ago)
+- New 8-K filed 2026-12-30 (material event)
+- Low float: 8.8M shares (moves fast both ways)
+- ⚠️ Dilution filing(s) in last 30d: 424B3
+- ⚠️ Under $1: delisting risk, wide spreads
+- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- ⚠️ No news or chatter found: signal is price/volume only
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### TRNR · BULLISH 2/10
+- 8-K just filed with the SEC (39m ago)
+- New 8-K filed 2026-12-30 (material event)
+- Volume 3.6x normal
+- StockTwits 59% bullish (22 tagged posts)
+- Volume today = 22.1x the entire float
+- Low float: 0.1M shares (moves fast both ways)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### VEEA · BULLISH 2/10
+- 8-K just filed with the SEC (20m ago)
+- New 8-K filed 2026-12-30 (material event)
+- Up 34% today
+- StockTwits 87% bullish (23 tagged posts)
+- Low float: 2.3M shares (moves fast both ways)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### FMC · BEARISH 2/10
+- New 8-K filed 2026-12-22 (material event)
+- Volume 2.8x normal
+- StockTwits 0% bullish (12 tagged posts)
+- Short interest 35% of float (squeeze fuel)
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### NWCL · BEARISH 2/10
+- Up 15% today
+- ⚠️ Dilution filing(s) in last 30d: 424B3
+- ⚠️ No news or chatter found: signal is price/volume only
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
+### MSAI · BULLISH 2/10
+- New 8-K filed 2026-12-14 (material event)
+- Up 23% today
+- Short interest 171% of float (squeeze fuel)
+- Low float: 1.3M shares (moves fast both ways)
 - ⚠️ No news or chatter found: signal is price/volume only
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
