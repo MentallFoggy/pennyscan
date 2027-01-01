@@ -1,5 +1,5 @@
 # Penny stock scanner
-_Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so far_
+_Last scan: Fri Jan 01, 05:48 PM ET · 40 stocks checked · 303 calls logged so far_
 
 ## Current signals
 
@@ -7,7 +7,6 @@ _Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so 
 |---|---|---|---|---|---|
 | **BMEA** | BULLISH | 5/10 | $0.50 | +16.8% | 3.1x |
 | **MGRX** | BULLISH | 4/10 | $0.29 | +22.4% | 13.4x |
-| **GPRO** | BEARISH | 3/10 | $0.69 | -7.7% | 0.8x |
 | **INDP** | BEARISH | 3/10 | $2.95 | +8.3% | 0.5x |
 | **ISPC** | BEARISH | 3/10 | $1.33 | -1.7% | 0.0x |
 | **QXL** | BEARISH | 3/10 | $3.45 | -0.9% | 0.0x |
@@ -15,6 +14,7 @@ _Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so 
 | **BLND** | BULLISH | 2/10 | $0.66 | +13.6% | 1.7x |
 | **DGXX** | BEARISH | 2/10 | $1.79 | +1.7% | 0.8x |
 | **RILY** | BEARISH | 2/10 | $2.33 | +0.4% | 0.8x |
+| **ABR** | BEARISH | 2/10 | $0.79 | +1.3% | 0.6x |
 | **DJT** | BULLISH | 2/10 | $1.72 | +5.8% | 1.6x |
 | **SPCE** | BULLISH | 2/10 | $1.09 | +3.8% | 1.9x |
 | **INDI** | BULLISH | 2/10 | $1.73 | +10.2% | 1.2x |
@@ -30,7 +30,7 @@ _Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so 
 - New 8-K filed 2026-12-03 (material event)
 - Up 17% today
 - Volume 3.1x normal
-- StockTwits 100% bullish (5 tagged posts)
+- StockTwits 100% bullish (6 tagged posts)
 - Short interest 27% of float (squeeze fuel)
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: 26% hit next day (n=164), 30% after 5 days (n=135)_
@@ -42,15 +42,6 @@ _Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so 
 - StockTwits 90% bullish (10 tagged posts)
 - ⚠️ Under $1: delisting risk, wide spreads
 - _Track record at this strength: 26% hit next day (n=164), 30% after 5 days (n=135)_
-
-### GPRO · BEARISH 3/10
-- News -: GoPro, Purple, among 6 companies facing bankruptcy risk in 2027 [bankruptcy]
-- New 8-K filed 2026-12-31 (material event)
-- Down 8% today
-- StockTwits 93% bullish (14 tagged posts)
-- ⚠️ Under $1: delisting risk, wide spreads
-- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
-- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
 ### INDP · BEARISH 3/10
 - New 8-K filed 2026-12-31 (material event)
@@ -89,7 +80,7 @@ _Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so 
 
 ### DGXX · BEARISH 2/10
 - New 8-K filed 2026-12-31 (material event)
-- StockTwits 83% bullish (12 tagged posts)
+- StockTwits 80% bullish (10 tagged posts)
 - ⚠️ Dilution filing(s) in last 30d: 424B5
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
@@ -101,8 +92,14 @@ _Last scan: Fri Jan 01, 12:12 PM ET · 40 stocks checked · 301 calls logged so 
 - ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
 - _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
 
+### ABR · BEARISH 2/10
+- News -: Arbor Realty Lost 90% in 2026. Now the NYSE Wants It Above $1 [reverse split]
+- New 8-K filed 2026-12-31 (material event)
+- ⚠️ Under $1: delisting risk, wide spreads
+- ⚠️ Shorting sub-$3 stocks is often impossible or very costly to borrow
+- _Track record at this strength: not enough data yet (0 graded calls). Treat as unproven._
+
 ### DJT · BULLISH 2/10
-- News +: Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get
 - New 8-K filed 2026-12-17 (material event)
 - Up 6% today
 - Short interest 21% of float (squeeze fuel)
